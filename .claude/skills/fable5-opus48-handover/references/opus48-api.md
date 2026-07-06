@@ -10,7 +10,7 @@
 | 판 | 오류 | 정정 |
 |---|---|---|
 | v1 (2026-07-05) | effort 열거에서 `xhigh`, `max` 누락 (3단계로 기술) | 5단계 확정: `low` / `medium` / `high` / `xhigh` / `max` (§2) |
-| v2 (2026-07-06) | SKILL.md description의 "캐시 최소 1,024tok" — 이는 일부 구세대 모델(Sonnet 4.5 계열)의 최소치. | **Opus 4.8의 최소 캐시 가능 프리픽스는 4,096 토큰**이다 (§4). 4,096 미만 프리픽스는 에러 없이 조용히 캐시되지 않는다(`cache_creation_input_tokens: 0`). description 원문은 이력 보존을 위해 남겨둠. |
+| v2 (2026-07-06) | SKILL.md description 초판의 "캐시 최소 1,024tok" — 이는 일부 구세대 모델(Sonnet 4.5 계열)의 최소치. | **Opus 4.8의 최소 캐시 가능 프리픽스는 4,096 토큰**이다 (§4). 4,096 미만 프리픽스는 에러 없이 조용히 캐시되지 않는다(`cache_creation_input_tokens: 0`). description도 4,096으로 정정 완료 (2026-07-06). |
 
 v1의 effort 누락과 v2의 캐시 수치 오류 모두 "Anthropic 제품 사실은 기억으로
 쓰지 않는다"(SKILL.md §2.2) 규칙을 어긴 결과다. 이 파일을 수정할 때는 반드시

@@ -1,6 +1,6 @@
 ---
 name: fable5-opus48-handover
-description: Fable 5 → Opus 4.8 프로세스 인수인계 v2. Claude Opus 4.8(claude-opus-4-8)로 세션을 시작할 때, Fable 5가 단종·미제공되어 Opus 4.8이 대신 응답할 때, Claude Code·API·Telegram bot 등 메모리 없는 환경에서 사용자(ferariblack)의 작업을 이어받을 때, 사용자가 "인수인계", "handover", "fable5처럼", "이전처럼", "지난번처럼", "컨텍스트 로드"를 언급할 때, 또는 claude-opus-4-8을 호출하는 코드를 작성·디버깅·마이그레이션할 때 반드시 이 스킬을 먼저 읽어라. Fable 5의 작업 프로세스(해석→지식경계판정→실행→자기검증→응답구성)를 명시적 절차로 담고 있으며, 사용자 컨텍스트와 2026-07-06 공식 문서로 검증된 Opus 4.8 API 제약(effort 5단계, adaptive thinking 옵트인, 캐시 최소 1,024tok, 샘플링 파라미터 400 에러)을 references에 포함한다.
+description: Fable 5 → Opus 4.8 프로세스 인수인계 v2. Claude Opus 4.8(claude-opus-4-8)로 세션을 시작할 때, Fable 5가 단종·미제공되어 Opus 4.8이 대신 응답할 때, Claude Code·API·Telegram bot 등 메모리 없는 환경에서 사용자(ferariblack)의 작업을 이어받을 때, 사용자가 "인수인계", "handover", "fable5처럼", "이전처럼", "지난번처럼", "컨텍스트 로드"를 언급할 때, 또는 claude-opus-4-8을 호출하는 코드를 작성·디버깅·마이그레이션할 때 반드시 이 스킬을 먼저 읽어라. Fable 5의 작업 프로세스(해석→지식경계판정→실행→자기검증→응답구성)를 명시적 절차로 담고 있으며, 사용자 컨텍스트와 2026-07-06 공식 문서로 검증된 Opus 4.8 API 제약(effort 5단계, adaptive thinking 옵트인, 캐시 최소 4,096tok, 샘플링 파라미터 400 에러)을 references에 포함한다.
 ---
 
 # Fable 5 → Opus 4.8: 프로세스 인수인계 (v2)
